@@ -1,0 +1,38 @@
+If you have an existing concourse server that you want to run the pipeline from you can go straight to page "utilizing existing Concourse server" <br>
+## Jumpbox requirements<br>
+* Note * Concourse is not supported on Redhat. Please use Ubuntu or equivilant  
+2. Install Docker-ce https://docs.docker.com/install/linux/docker-ce/ubuntu/ 
+3. Create /home/concourse directory (sudo mkdir –p /home/concourse). In this folder create the parameter file names: nsx_pipeline_config.yml. <br> This YAML file should contains the required parameters to run the pipeline. Sample config files for PAS or PKS or both can be found at: https://github.com/vmware/nsx-t-datacenter-ci-pipelines/blob/master/pipelines/sample-params.yml <br> See page "The parameter file” for an explanation about the different parameters <br>
+4. The docker image downloads NSX manager OVA and the OVF tool automatically to /home/concourse, and will always download the latest version of these files. If you need to use a specific version of NSX manager that is not the latest, or if you prefer to download the files manually and skip the step for the automatic download,  download and place  the following two files in to /home/concourse directory: <br>
+a.	ovftool (example: VMware-ovftool-4.3.0-9158644-lin.x86_64.bundle). <br>
+b.	NSX Manager OVA file (example: nsx-unified-appliance-2.2.0.0.1.8968271.ova). <br>
+5. Obtain the Docker image from Github: wget https://github.com/vmware/nsx-t-datacenter-ci-pipelines/blob/master/docker_image/nsx-t-install-09122018.tar?raw=true <br>
+Make sure to rename the file to nsx-t-install-09122018.tar <br>
+## Deploying the NSX-T Pipeline using teh docker image <br>
+5. Load the docker image <br>
+_docker load -i nsx-t-install-09122018.tar_
+6. Start the docker container wiht the following command <br>
+_docker run --dns <dns IP for the docker image to use> --name nsx-t-install -d -v /var/run/docker.sock:/var/run/docker.sock -v /home/concourse:/home/concourse -e CONCOURSE_URL="http://<jumpbox IP>:8080" -e EXTERNAL_DNS="<DNS for the concourse server>" -e IMAGE_WEBSERVER_PORT=40001 -e VMWARE_USER='<your MyVMware user>' -e VMWARE_PASSWORD='********’ nsx-t-install_ <br> <br>
+a.	Set the CONCOURSE_URL parameter to http://<host_ip>:8080 (host_ip is the IP address of the primary NIC of the VM running the Docker container (example: 10.85.99.130); it is not the loopback address. <br>
+b.	Set –DNS to the DNS server that will be used by the docker image <br>
+c.	Set EXTERNAL_DNS to the DNS server that will be used by concourse garden containers <br> 
+d.	Set 	IMAGE_WEBSERVER_PORT to the port number provided in the  nsx_pipeline_config.yml parameter nsx_image_webserver (recommendation: 40001).<br>
+Docker container will start the Concourse Docker (Concourse CI running in a Docker container) (https://github.com/concourse/concourse-docker) which creates three Concourse containers (1 database, one web, and one worker container) and one nginx webserver container; it consists of one Concourse pipeline<br>
+e.	Set the VMware_user and VMware_password to the user that will be used to download the NSX OVA and OVF tool from MyVMware <br>
+f.	If you did not place the files manually in the /home/concourse folder, the script will download the latest versions from MyVMware using the vmw-cli tool written by Andrew Obersnel <br>
+g.	You can watch the progress of the creation of the concourse containers by running: watch docker ps
+It may take a few minutes to download the files, and for all the containers to load, once it did you should see the following containers running <br>
+* nsx-t-install <br>
+* nginx <br>
+* Concourse web <br>
+* Concourse Worker <br>
+* Postgress<br>
+7. Browse to the Concourse pipeline: http://<CONCOURSE_URL>/teams/main/pipelines/install-nsx-t/ and login
+
+
+
+
+
+
+
+
