@@ -5,7 +5,7 @@
 
 [[Unsupported configuration by the pipeline]]
 
-# Pre-requirements
+# Network Pre-requirements
 [[NSX-T Physical Network Requirements]]
 
 [[PAS/PKS Logical network requirements]]
