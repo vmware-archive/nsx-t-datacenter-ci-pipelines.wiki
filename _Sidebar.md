@@ -12,4 +12,5 @@
 
 # Deployment
 [[Deploying Concourse using the Docker Image]]
+
 [[Deploying using an existing Concourse server]]
