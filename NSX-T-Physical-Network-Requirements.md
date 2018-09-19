@@ -1,4 +1,5 @@
-The following are the requirements for deploying nsx-t for PAS/PKS:
+The following are the requirements for deploying nsx-t for PAS/PKS using the pipeline:
+Note - The requirements below are suitable for a basic deployment of NSX-T using the pipeline. For more elaborate guidance on the design of the solution and deployment of different scales please refer to the NSX-T design official guide: https://communities.vmware.com/docs/DOC-37591 
 
 Make sure you have vCenter and clusters setup according to the requirements of the workload you plan to run. Usually, for PAS and PKS, you will need a minimum of a management cluster and a payload cluster. Production environments require a minimum of 3 clusters for availability purposes. 
 
