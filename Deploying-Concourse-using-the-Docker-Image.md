@@ -8,7 +8,7 @@ a.	ovftool (example: VMware-ovftool-4.3.0-9158644-lin.x86_64.bundle). <br>
 b.	NSX Manager OVA file (example: nsx-unified-appliance-2.2.0.0.1.8968271.ova). <br>
 5. Obtain the Docker image from Github: wget https://github.com/vmware/nsx-t-datacenter-ci-pipelines/blob/master/docker_image/nsx-t-install-09122018.tar?raw=true <br>
 Make sure to rename the file to nsx-t-install-09122018.tar <br>
-## Deploying the NSX-T Pipeline using teh docker image <br>
+## Deploying the NSX-T Pipeline using the docker image <br>
 5. Load the docker image <br>
 _docker load -i nsx-t-install-09122018.tar_
 6. Start the docker container wiht the following command <br>
