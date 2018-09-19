@@ -6,9 +6,9 @@
 [[Unsupported configuration by the pipeline]]
 
 # Pre-requirements
-[[Physical Network Requirements]]
+[[NSX-T Physical Network Requirements]]
 
-[[Logical network configuration]]
+[[PAS/PKS Logical network requirements]]
 
 # Deployment
 [[Deploying Concourse using the Docker Image]]
