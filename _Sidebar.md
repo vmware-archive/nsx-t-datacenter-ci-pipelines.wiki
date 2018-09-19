@@ -1,5 +1,5 @@
 # Overview
-[[Overview]]
+[[Home]]
 
 [[Information about the pipeline]]
 
