@@ -13,6 +13,6 @@
 # Deployment
 [[Deploying Concourse using the Docker Image]]
 
-[[Deploying using an existing Concourse server]]
+[[Configuring the pipeline to run on an existing Concourse server]]
 
 [[Running the pipeline]]
