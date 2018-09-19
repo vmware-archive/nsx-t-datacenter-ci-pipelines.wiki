@@ -1,4 +1,4 @@
-The following capabilities are not supported in this version of the Pipeline and are planned for future deployments. <br> 
+The following capabilities are not supported in this version of the Pipeline and are planned for future versions. <br> 
 
 * BGP – This pipeline yet to support BGP configuration and only supports static route deployment. If BGP is a requirement, deploy the pipeline with static route config and manually configure BGP.
 
