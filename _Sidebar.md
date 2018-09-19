@@ -7,3 +7,4 @@
 
 # Pre-requirements
 [[Physical Network Requirements]]
+[[Logical network configuration]]
