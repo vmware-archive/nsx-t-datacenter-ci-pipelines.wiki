@@ -1,4 +1,4 @@
-### Note - The requirements below are suitable for a basic deployment of NSX-T using the pipeline. For more elaborate guidance on the design of the solution and deployment of different scales please refer to the NSX-T design official guide: https://communities.vmware.com/docs/DOC-37591 <br>
+### Note - The requirements below are suitable for a basic deployment of NSX-T using the pipeline. For more elaborate guidance on the design and deployment at scale and different topologies,  please refer to the NSX-T design official guide: https://communities.vmware.com/docs/DOC-37591 <br>
 
 The following are the requirements for deploying nsx-t for PAS/PKS using the pipeline:<br> 
 
