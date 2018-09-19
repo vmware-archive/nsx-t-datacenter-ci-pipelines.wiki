@@ -8,5 +8,5 @@ The following are the sections of this guide/post:
 4.	Check deployment
 5.	Troubleshooting 
 
-For more information about Concourse  check out the Concourse tutorial by Stark & Wayne and Pivotal’s Concourse page https://pivotal.io/Concourse 
+For more information about Concourse  check out the Concourse tutorial by Stark & Wayne and Pivotal’s Concourse page https://pivotal.io/Concourse <br>
 For more information about NSX-T see  https://blogs.vmware.com/networkvirtualization/2017/08/nsx-t-2-0.html/
