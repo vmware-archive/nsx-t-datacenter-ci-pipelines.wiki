@@ -21,7 +21,9 @@ Docker container will start the Concourse Docker (Concourse CI running in a Dock
 e.	Set the VMware_user and VMware_password to the user that will be used to download the NSX OVA and OVF tool from MyVMware <br>
 f.	If you did not place the files manually in the /home/concourse folder, the script will download the latest versions from MyVMware using the vmw-cli tool written by Andrew Obersnel <br>
 g.	You can watch the progress of the creation of the concourse containers by running: watch docker ps
-It may take a few minutes to download the files, and for all the containers to load, once it did you should see the following containers running <br>
+It may take a few minutes to download the files, and for all the containers to load, once it did you should see the following containers running <br><br>
+![](https://github.com/vmware/nsx-t-datacenter-ci-pipelines/blob/Wiki-files/Wiki%20images/continers.jpg)
+<br>
 * nsx-t-install <br>
 * nginx <br>
 * Concourse web <br>
