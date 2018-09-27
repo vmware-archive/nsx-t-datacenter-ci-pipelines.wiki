@@ -18,3 +18,5 @@
 [[Running the pipeline]]
 
 [[The parameter file]]
+
+# Operations
