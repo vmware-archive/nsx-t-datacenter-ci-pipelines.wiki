@@ -30,5 +30,6 @@ Required for later deployment of PKS and/or PAS
 |4.5|PKS Operations manager|Record pointing to PKS operations manager DNAT IP (If routed direct IP)|
 |4.6|PKS UAA service|Record pointing to PKS UAA DNAT IP e.g. uaa.pks<domain> (If routed direct IP)|
 |4.7|PKS API service|Record pointing to PKS API Service DNAT IP e.g. api.pks<domain> (If routed direct IP)|
-note 4.5 and 4.6 point ot the same IP
+|-------------|------------|------------|
+note - IPs for UAA (4.5) and API (4.6) are the same currently 
 
