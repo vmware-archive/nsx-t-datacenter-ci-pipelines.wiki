@@ -27,5 +27,8 @@ Required for later deployment of PKS and/or PAS
 |4.2|PAS Operations manager| DNS record pointing to the PAS operations manager DNAT IP (If routed direct IP)|
 |4.3|*.apps.fqdn|The record for the apps wildcard name in PAS pointing to the GoRouters  LB VIP IP |
 |4.4|*.sys.fqdn|The record for the system wildcard name in PAS pointing to the GoRouters  LB VIP IP|
-|4.5|PKS Operations manager|Record pointing to PAS operations manager DNAT IP (If routed direct IP)|
+|4.5|PKS Operations manager|Record pointing to PKS operations manager DNAT IP (If routed direct IP)|
+|4.6|PKS UAA service|Record pointing to PKS UAA DNAT IP e.g. uaa.pks<domain> (If routed direct IP)|
+|4.7|PKS API service|Record pointing to PKS API Service DNAT IP e.g. api.pks<domain> (If routed direct IP)|
+note 4.5 and 4.6 point ot the same IP
 
