@@ -20,3 +20,5 @@
 [[The parameter file]]
 
 # Operations
+[[Operations]]
+[[Troubleshooting]]
