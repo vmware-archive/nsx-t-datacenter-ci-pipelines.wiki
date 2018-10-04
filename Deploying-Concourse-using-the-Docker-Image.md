@@ -11,9 +11,13 @@ Make sure to rename the file to nsx-t-install-09122018.tar <br>
 ## Deploying the NSX-T Pipeline using the docker image <br>
 5. Load the docker image <br>
 _docker load -i nsx-t-install-09122018.tar_
-6. Start the docker container wiht the following command <br>
+6. Start the docker container wiht the following command <br> 
+<br>
 _docker run -d -v /var/run/docker.sock:/var/run/docker.sock -v /home/concourse:/home/concourse -e CONCOURSE_URL="<http://jumpbox_ip>:8080" -e EXTERNAL_DNS="dns server for concourse" -e IMAGE_WEBSERVER_PORT=40001 -e VMWARE_USER='MyVMware user to download bits' -e VMWARE_PASSWORD='MyVMware user password' nsx-t-install
  -e EXTERNAL_DNS="<DNS for the concourse server>" -e IMAGE_WEBSERVER_PORT=40001 -e VMWARE_USER='<your MyVMware user>' -e VMWARE_PASSWORD='********’ nsx-t-install_ <br> <br>
+<br>
+If you want to download NSX-T 2.3, add the following to the command _-e NSXT_VERSION=2.3.0_ <br>
+<br>
 a.	Set the CONCOURSE_URL parameter to http://<host_ip>:8080 (host_ip is the IP address of the primary NIC of the VM running the Docker container (example: 10.85.99.130); it is not the loopback address. <br>
 b.	Set –DNS to the DNS server that will be used by the docker image <br>
 c.	Set EXTERNAL_DNS to the DNS server that will be used by concourse garden containers <br> 
