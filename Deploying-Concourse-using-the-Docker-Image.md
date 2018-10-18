@@ -13,8 +13,7 @@ Make sure to rename the file to nsx-t-install-09122018.tar <br>
 _docker load -i nsx-t-install-09122018.tar_
 6. Start the docker container wiht the following command <br> 
 <br>
-docker run -d -v /var/run/docker.sock:/var/run/docker.sock -v /home/concourse:/home/concourse -e CONCOURSE_URL="<http://jumpbox_ip>:8080" -e EXTERNAL_DNS="dns server for concourse" -e IMAGE_WEBSERVER_PORT=40001 -e VMWARE_USER='MyVMware user to download bits' -e VMWARE_PASSWORD='MyVMware user password' nsx-t-install
- -e EXTERNAL_DNS="<DNS for the concourse server>" -e IMAGE_WEBSERVER_PORT=40001 -e VMWARE_USER='<your MyVMware user>' -e VMWARE_PASSWORD='********’ nsx-t-install <br> <br>
+docker run -d -v /var/run/docker.sock:/var/run/docker.sock -v /home/concourse:/home/concourse -e CONCOURSE_URL="<http://jumpbox_ip>:8080" -e EXTERNAL_DNS="dns server for concourse" -e IMAGE_WEBSERVER_PORT=40001 -e VMWARE_USER='MyVMware user to download bits' -e VMWARE_PASSWORD='MyVMware user password' nsx-t-install <br> <br>
 <br>
 If you want to download NSX-T 2.3, add the following to the command _-e NSXT_VERSION=2.3.0_ <br>
 <br>
