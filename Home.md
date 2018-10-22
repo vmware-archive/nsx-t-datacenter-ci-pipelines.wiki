@@ -9,6 +9,7 @@ The following are the sections of this guide:
 4.	Check deployment
 5.	Troubleshooting 
 
-Here is a demo on how to use the pipeline: [https://www.youtube.com/watch?v=wU6FW1eC5B8](https://www.youtube.com/watch?v=wU6FW1eC5B8) <br>
+Here is a demo on how to use the pipeline: [![Demo video](https://raw.githubusercontent.com/vmware/nsx-t-datacenter-ci-pipelines/Wiki-files/Wiki%20images/2018-10-22%2009_48_43-(261)%20How%20to%20deploy%20NSX-T%20Datacenter%20CI%20pipeline%20with%20Concourse%20-%20YouTube.jpg)](http://www.youtube.com/watch?v=wU6FW1eC5B8)
+ <br>
 For more information about Concourse  check out the Concourse tutorial by Stark & Wayne and Pivotal’s Concourse page https://pivotal.io/Concourse <br>
 For more information about NSX-T see  https://blogs.vmware.com/networkvirtualization/2017/08/nsx-t-2-0.html/
