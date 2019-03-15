@@ -1,4 +1,6 @@
 If you have an existing concourse server that you want to run the pipeline from you can go straight to page "utilizing existing Concourse server" <br>
+If you are planning on using this docker image make sure to comment out in the param file the filenames of the manager ova and the ovftool as follows <br>
+![](https://github.com/vmware/nsx-t-datacenter-ci-pipelines/blob/Wiki-files/Wiki%20images/2019-03-15%2010_54_30-pipeline-1%20-%20Remote%20Desktop%20Connection.jpg?raw=true)
 ## Jumpbox requirements<br>
 * Note * Concourse is not supported on Redhat. Please use Ubuntu or equivilant  
 2. Install Docker-ce https://docs.docker.com/install/linux/docker-ce/ubuntu/ 
@@ -11,7 +13,7 @@ Make sure to rename the file to nsx-t-install-09122018.tar <br>
 ## Deploying the NSX-T Pipeline using the docker image <br>
 5. Load the docker image <br>
 _docker load -i nsx-t-install-09122018.tar_
-6. Start the docker container wiht the following command <br> 
+6. Start the docker container with the following command <br> 
 <br>
 docker run -d -v /var/run/docker.sock:/var/run/docker.sock -v /home/concourse:/home/concourse -e CONCOURSE_URL="(http://jumpbox_ip):8080" -e EXTERNAL_DNS="dns server for concourse" -e IMAGE_WEBSERVER_PORT=40001 -e VMWARE_USER='MyVMware user to download bits' -e VMWARE_PASSWORD='MyVMware user password' nsx-t-install <br> <br>
 <br>
