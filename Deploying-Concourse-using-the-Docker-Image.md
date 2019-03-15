@@ -17,7 +17,7 @@ _docker load -i nsx-t-install-09122018.tar_
 <br>
 docker run -d -v /var/run/docker.sock:/var/run/docker.sock -v /home/concourse:/home/concourse -e CONCOURSE_URL="(http://jumpbox_ip):8080" -e EXTERNAL_DNS="dns server for concourse" -e IMAGE_WEBSERVER_PORT=40001 -e VMWARE_USER='MyVMware user to download bits' -e VMWARE_PASSWORD='MyVMware user password' nsx-t-install <br> <br>
 <br>
-If you want to download NSX-T 2.3, add the following to the command _-e NSXT_VERSION=2.3.0_ <br>
+If you want to download a specific version of NSX-T such as NSX-T 2.4, append the following to the command _-e NSXT_VERSION=2.4.0_ <br>
 <br>
 a.	Set the CONCOURSE_URL parameter to http://<host_ip>:8080 (host_ip is the IP address of the primary NIC of the VM running the Docker container (example: 10.85.99.130); it is not the loopback address. <br>
 b.	Set –DNS to the DNS server that will be used by the docker image <br>
