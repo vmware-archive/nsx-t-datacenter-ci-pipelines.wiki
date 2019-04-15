@@ -1,4 +1,4 @@
-If you have an existing concourse server that you want to run the pipeline from you can go straight to page "utilizing existing Concourse server" <br>
+If you have an existing concourse server that you want to run the pipeline from you can go straight to page "[Configuring the pipeline to run on an existing Concourse server](https://github.com/vmware/nsx-t-datacenter-ci-pipelines/wiki/Configuring-the-pipeline-to-run-on-an-existing-Concourse-server)" <br>
 If you are planning on using this docker image make sure to comment out in the param file the filenames of the manager ova and the ovftool as follows <br>
 ![](https://github.com/vmware/nsx-t-datacenter-ci-pipelines/blob/Wiki-files/Wiki%20images/2019-03-15%2010_54_30-pipeline-1%20-%20Remote%20Desktop%20Connection.jpg?raw=true)
 ## Jumpbox requirements<br>
