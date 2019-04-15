@@ -1,8 +1,8 @@
-The "nsx-t-ci-pipeline" Docker image automatically performs the following tasks:
-** If the NSX-T and OVFTool bits are not detected in /home/concourse folder the Docker image will download them automatically using the [vmw-cli](https://github.com/apnex/vmw-cli) project
-** Deploys NGINX and to serve the bits to the pipeline <br>
-** Deploys Concourse <br>
-** Registres the pipeline and unpauses it <br>
+The "nsx-t-ci-pipeline" Docker image automatically performs the following tasks: <br>
+* If the NSX-T and OVFTool bits are not detected in /home/concourse folder the Docker image will download them automatically using the [vmw-cli](https://github.com/apnex/vmw-cli) project
+* Deploys NGINX and to serve the bits to the pipeline <br>
+* Deploys Concourse <br>
+* Registres the pipeline and unpauses it <br>
 By performing these tasks the Docker image saves on time running these repetitive tasks, if you have an existing concourse server that you want to run the pipeline from you can go straight to page "[Configuring the pipeline to run on an existing Concourse server](https://github.com/vmware/nsx-t-datacenter-ci-pipelines/wiki/Configuring-the-pipeline-to-run-on-an-existing-Concourse-server)" <br>
 If you are planning on using this docker image make sure to comment out in the param file the filenames of the manager ova and the ovftool as follows <br>
 ![](https://github.com/vmware/nsx-t-datacenter-ci-pipelines/blob/Wiki-files/Wiki%20images/2019-03-15%2010_54_30-pipeline-1%20-%20Remote%20Desktop%20Connection.jpg?raw=true)
