@@ -4,7 +4,7 @@ The "nsx-t-ci-pipeline" Docker image automatically performs the following tasks:
 * Deploys Concourse <br>
 * Registres the pipeline and unpauses it <br>
 By performing these tasks automatically the Docker image saves you on time running these repetitive tasks. <br>
-But, if you have an existing concourse server that you want to run the pipeline from you can go straight to page "[Configuring the pipeline to run on an existing Concourse server](https://github.com/vmware/nsx-t-datacenter-ci-pipelines/wiki/Configuring-the-pipeline-to-run-on-an-existing-Concourse-server)" <br>
+But, if you have an existing concourse server that you want to run the pipeline from, you can skip this page and go straight to page "[Configuring the pipeline to run on an existing Concourse server](https://github.com/vmware/nsx-t-datacenter-ci-pipelines/wiki/Configuring-the-pipeline-to-run-on-an-existing-Concourse-server)" <br>
 If you are planning on using this docker image make sure to comment out in the param file the filenames of the manager ova and the ovftool as follows <br>
 ![](https://github.com/vmware/nsx-t-datacenter-ci-pipelines/blob/Wiki-files/Wiki%20images/2019-03-15%2010_54_30-pipeline-1%20-%20Remote%20Desktop%20Connection.jpg?raw=true)
 ## Jumpbox requirements<br>
