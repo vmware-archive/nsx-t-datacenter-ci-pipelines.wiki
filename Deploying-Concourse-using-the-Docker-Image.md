@@ -1,4 +1,4 @@
-This Docker image automatically performs the following tasks:
+The "nsx-t-ci-pipeline" Docker image automatically performs the following tasks:
 ** If the NSX-T and OVFTool bits are not detected in /home/concourse folder the Docker image will download them automatically using the [vmw-cli](https://github.com/apnex/vmw-cli) project
 ** Deploys NGINX and to serve the bits to the pipeline <br>
 ** Deploys Concourse <br>
