@@ -48,9 +48,12 @@ It may take a few minutes to download the files, and for all the containers to l
 8. Browse to the Concourse page: http://<CONCOURSE_URL>/teams/main/pipelines/install-nsx-t/ and login with the following defualt credentials<br><br>
 user: nsx <br>
 password: vmware <br>
+
 ![](https://github.com/vmware/nsx-t-datacenter-ci-pipelines/blob/Wiki-files/Wiki%20images/concourse1.jpg)
+
 9. Click on the "main" team<br>
- ![](https://github.com/vmware/nsx-t-datacenter-ci-pipelines/blob/Wiki-files/Wiki%20images/concourse2.png)
+
+![](https://github.com/vmware/nsx-t-datacenter-ci-pipelines/blob/Wiki-files/Wiki%20images/concourse2.png)
 
 <br>
 
