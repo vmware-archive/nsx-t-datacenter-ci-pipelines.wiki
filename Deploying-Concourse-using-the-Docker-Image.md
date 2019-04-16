@@ -36,7 +36,9 @@ e.	Set the VMware_user and VMware_password to the user that will be used to down
 6. If you did not place the files manually in the /home/concourse folder, the script will download the latest versions from MyVMware using the vmw-cli tool written by Andrew Obersnel <br>
 7.	You can watch the progress of the creation of the containers by running: watch docker ps
 It may take a few minutes to download the files, and for all the containers to load, once it did you should see the following containers running <br><br>
-[watch docker ps](https://github.com/vmware/nsx-t-datacenter-ci-pipelines/blob/Wiki-files/Wiki%20images/continers.jpg)
+
+![](https://github.com/vmware/nsx-t-datacenter-ci-pipelines/blob/Wiki-files/Wiki%20images/continers.jpg)
+
 <br>
 * nsx-t-install <br>
 * nginx <br>
