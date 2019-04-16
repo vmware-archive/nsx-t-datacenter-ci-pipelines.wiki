@@ -34,17 +34,18 @@ d.	Set 	IMAGE_WEBSERVER_PORT to the port number provided in the  nsx_pipeline_co
 Docker container will start the Concourse Docker (Concourse CI running in a Docker container) (https://github.com/concourse/concourse-docker) which creates three Concourse containers (1 database, one web, and one worker container) and one nginx webserver container; it consists of one Concourse pipeline<br>
 e.	Set the VMware_user and VMware_password to the user that will be used to download the NSX OVA and OVF tool from MyVMware <br>
 6. If you did not place the files manually in the /home/concourse folder, the script will download the latest versions from MyVMware using the vmw-cli tool written by Andrew Obersnel <br>
-7.	You can watch the progress of the creation of the concourse containers by running: watch docker ps
+7.	You can watch the progress of the creation of the containers by running: watch docker ps
 It may take a few minutes to download the files, and for all the containers to load, once it did you should see the following containers running <br><br>
-![](https://github.com/vmware/nsx-t-datacenter-ci-pipelines/blob/Wiki-files/Wiki%20images/continers.jpg)
+[watch docker ps](https://github.com/vmware/nsx-t-datacenter-ci-pipelines/blob/Wiki-files/Wiki%20images/continers.jpg)
 <br>
 * nsx-t-install <br>
 * nginx <br>
 * Concourse web <br>
 * Concourse Worker <br>
 * Postgress<br>
-8. Browse to the Concourse pipeline: http://<CONCOURSE_URL>/teams/main/pipelines/install-nsx-t/ and login<br><br>
-
+8. Browse to the Concourse page: http://<CONCOURSE_URL>/teams/main/pipelines/install-nsx-t/ and login with the following defualt credentials<br><br>
+user: nsx <br>
+password: vmware <br>
 ![](https://github.com/vmware/nsx-t-datacenter-ci-pipelines/blob/Wiki-files/Wiki%20images/concourse1.jpg)
 9. Click on the "main" team<br>
  ![](https://github.com/vmware/nsx-t-datacenter-ci-pipelines/blob/Wiki-files/Wiki%20images/concourse2.png)
