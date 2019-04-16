@@ -46,6 +46,7 @@ It may take a few minutes to download the files, and for all the containers to l
 * Concourse Worker <br>
 * Postgress<br>
 8. Browse to the Concourse page: http://<CONCOURSE_URL>/teams/main/pipelines/install-nsx-t/ 
+
 ![](https://github.com/vmware/nsx-t-datacenter-ci-pipelines/blob/Wiki-files/Wiki%20images/concourse1.jpg) <br>
 
 login with the following defualt credentials<br><br>
