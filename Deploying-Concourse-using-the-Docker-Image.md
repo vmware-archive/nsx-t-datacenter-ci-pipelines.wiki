@@ -12,14 +12,17 @@ If you are planning on using this docker image to download the bits, make sure t
 * Note * Concourse is not supported on Redhat. Please use Ubuntu or equivilant  
 2. Install Docker-ce https://docs.docker.com/install/linux/docker-ce/ubuntu/ 
 3. Create /home/concourse directory (sudo mkdir –p /home/concourse). In this folder create the parameter file names: nsx_pipeline_config.yml. <br> This YAML file should contains the required parameters to run the pipeline. Sample config files for PAS or PKS or both can be found at: https://github.com/vmware/nsx-t-datacenter-ci-pipelines/blob/master/pipelines/sample-params.yml <br> See page "The parameter file” for an explanation about the different parameters <br>
-4. The docker image downloads NSX manager OVA and the OVF tool automatically to /home/concourse, and will always download the latest version of these files. For this purpose the docker image initiates vmw-cli which downloads binaries from my.vmware.com website automatically (a project by Andrew Obersnel https://github.com/apnex/vmw-cli) if you need to use a specific version of NSX manager that is not the latest, or if you prefer to download the files manually and skip the step for the automatic download,  download and place  the following two files in to /home/concourse directory: <br>
+4. The docker image downloads NSX manager OVA and the OVF tool automatically to /home/concourse, and will always download the latest version of these files. For this purpose the docker image initiates vmw-cli which downloads binaries from my.vmware.com website automatically (a project by Andrew Obersnel https://github.com/apnex/vmw-cli) if you want to download the files manually and skip the step for the automatic download,  download and place  the following two files in to /home/concourse directory: <br>
 a.	ovftool (example: VMware-ovftool-4.3.0-9158644-lin.x86_64.bundle). <br>
-b.	NSX Manager OVA file (example: nsx-unified-appliance-2.2.0.0.1.8968271.ova). <br>
-5. Obtain the Docker image from Github: wget https://github.com/vmware/nsx-t-datacenter-ci-pipelines/blob/master/docker_image/nsx-t-install-09122018.tar?raw=true <br>
-Make sure to rename the file to nsx-t-install-09122018.tar <br>
+b.	NSX Manager OVA file. <br>
+5. Obtain the Docker image for the version of NSX-T you are installing from the appropriate brnach. The Master branch will always deploy the latest <br>
+e.g: <br>
+NSX-T 2.3: wget https://github.com/vmware/nsx-t-datacenter-ci-pipelines/blob/nsxt_2.3.0/docker_image/nsx-t-install-03252019.tar?raw=true <br>
+NSX-T 2.4: wget https://github.com/vmware/nsx-t-datacenter-ci-pipelines/blob/nsxt_2.4.0/docker_image/nsx-t-install-03252019-ua.tar?raw=true <br>
+
 ## Deploying the NSX-T Pipeline using the docker image <br>
 5. Load the docker image <br>
-_docker load -i nsx-t-install-09122018.tar_
+_docker load -i <file name .atr>_
 6. Start the docker container with the following command <br> 
 <br>
 docker run -d -v /var/run/docker.sock:/var/run/docker.sock -v /home/concourse:/home/concourse -e CONCOURSE_URL="(http://jumpbox_ip):8080" -e EXTERNAL_DNS="dns server for concourse" -e IMAGE_WEBSERVER_PORT=40001 -e VMWARE_USER='MyVMware user to download bits' -e VMWARE_PASSWORD='MyVMware user password' nsx-t-install <br> <br>
