@@ -15,10 +15,6 @@ If you are planning on using this docker image to download the bits, make sure t
 4. The docker image downloads NSX manager OVA and the OVF tool automatically to /home/concourse, and will always download the latest version of these files. For this purpose the docker image initiates vmw-cli which downloads binaries from my.vmware.com website automatically (a project by Andrew Obersnel https://github.com/apnex/vmw-cli) if you want to download the files manually and skip the step for the automatic download,  download and place  the following two files in to /home/concourse directory: <br>
 a.	ovftool (example: VMware-ovftool-4.3.0-9158644-lin.x86_64.bundle). <br>
 b.	NSX Manager OVA file. <br>
-5. Obtain the Docker image for the version of NSX-T you are installing from the appropriate brnach. The Master branch will always deploy the latest <br>
-e.g: <br>
-NSX-T 2.3: wget https://github.com/vmware/nsx-t-datacenter-ci-pipelines/blob/nsxt_2.3.0/docker_image/nsx-t-install-03252019.tar?raw=true <br>
-NSX-T 2.4: wget https://github.com/vmware/nsx-t-datacenter-ci-pipelines/blob/nsxt_2.4.0/docker_image/nsx-t-install-03252019-ua.tar?raw=true <br>
 
 ## Deploying the NSX-T Pipeline using the docker image <br>
 5. Load the docker image <br>
@@ -27,7 +23,9 @@ _docker load -i <file name .atr>_
 <br>
 docker run -d -v /var/run/docker.sock:/var/run/docker.sock -v /home/concourse:/home/concourse -e CONCOURSE_URL="(http://jumpbox_ip):8080" -e EXTERNAL_DNS="dns server for concourse" -e IMAGE_WEBSERVER_PORT=40001 -e VMWARE_USER='MyVMware user to download bits' -e VMWARE_PASSWORD='MyVMware user password' nsx-t-install <br> <br>
 <br>
-If you want to download a specific version of NSX-T such as NSX-T 2.4, append the following to the command _-e NSXT_VERSION=2.4.0_ <br>
+The following is an explanation of the parameters fo the command: <br>
+If you want to download and run a specific version of NSX-T such as NSX-T 2.4, append the following to the command _-e NSXT_VERSION=2.4.0_ <br>
+If you don't specify a version the docker image will revert to Master which is always the latest supported version 
 <br>
 a.	Set the CONCOURSE_URL parameter to http://<host_ip>:8080 (host_ip is the IP address of the primary NIC of the VM running the Docker container (example: 10.85.99.130); it is not the loopback address. <br>
 b.	Set –DNS to the DNS server that will be used by the docker image <br>
