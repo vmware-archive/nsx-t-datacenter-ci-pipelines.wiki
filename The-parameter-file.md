@@ -1,12 +1,15 @@
 The following are the sections of the parameter for the pipeline (if you are running it using the Docker image it will be placed in /home/concourse/nsx_pipeline_config.yml): <br>
 
-1. General <br>
+### General: <br>
 
 **nsx_t_pipeline_branch: master** <br>
-used for testing of other branches. Use Master for most deployments  
+Use 'master' for 2.4.0 and later deployments. use 'nsxt_2.3.0' for earlier deployments. <br>
+DO NOT specify this parameter if using nsx-t-install docker image <br>
+**nsxt_ansible_branch: master** <br>
+Use 'master' for 2.4.0 and later deployments. use 'v1.0.0' for earlier deployments. <br>
+DO NOT specify this parameter if using nsx-t-install docker image <br>
 
-
-NSX parameters: 
+### NSX parameters: 
 
 The following configuration is for the vCenter where the NSX Manager and controllers will be deployed <br>
 _**vcenter_ip: 192.168.110.22                    <br>**_
