@@ -5,6 +5,8 @@
 
 [[Unsupported configuration by the pipeline]]
 
+[[NSX-T 2.5 deployment information]]
+
 # Network Pre-requirements
 [[NSX-T Physical Network Requirements]]
 
