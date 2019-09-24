@@ -6,7 +6,7 @@ nsx_t_pipeline_branch: nsxt_2.5.0 <br>
 
 If using the docker image to deploy concourse, the parameter file is the nsx_config_param.yml file under /home/concourse. 
 
-If you download the bits using the vmw-cli embedded in the docker image add in the "docker run" command add the following environment variable "-e NSXT_VERSION=2.5.0". If downloaded manually continue as usual by specifying teh file name in the parameter file as specified here:https://github.com/vmware/nsx-t-datacenter-ci-pipelines/wiki/Deploying-Concourse-using-the-Docker-Image <br> <br>
+If you are downloading the NSX-T bits using the vmw-cli embedded in the docker image, specify in the "docker run" command the following environment variable "-e NSXT_VERSION=2.5.0" to let vmw-cli know which version to download. If downloaded manually continue as usual by specifying teh file name in the parameter file as specified here:https://github.com/vmware/nsx-t-datacenter-ci-pipelines/wiki/Deploying-Concourse-using-the-Docker-Image <br> <br>
 
 Submit your comments and have fun!
    
