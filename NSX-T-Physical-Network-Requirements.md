@@ -21,7 +21,7 @@ For this guide, the assumption is that we deploy NSX-T for PKS or PAS or BOTH in
 |1.8| Routing – option 1 - Static route| On the physical switches that are the next hop from the edges, we will need to set up a static route. This static route will point to the Tier0 IP to reach the SNAT/VIP subnet (T0 IP is specified in row #1.5 above. The SNAT/VIP is specified in row #2.5)|<br>
 |Option 2|Proxy ARP|starting from version 2.4 NSX-T supports "Proxy ARP" on T0 (defined as the edge network on 1.4). <br> With this feature, NAT, LB or any stateful services can be configured with an IP address that belong to the network of the Tier0 uplink and no additional routed network and static route or BGP is required to it. |
 
-|1.9|Network Card|Each ESXi server that will have logical networks configured will need unused NICs that will be claimed by the NSX nSwitches. <br> If you plan to place Ops manager and BOSH (PCF control plane) on the management cluster, you will need additional unused NICs for that there as well
+|1.9|Network Card|Each ESXi server that will have logical networks configured will need unused NICs that will be claimed by the NSX nSwitches. <br> you can use the same NICs for both esxi services and NSX-T, if you plan to use only 2 NICs for everything you will need to setup an nVDS on one of the NICs and migrate the esxi services|
 
 
 
